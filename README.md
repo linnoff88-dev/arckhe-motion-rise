@@ -28,14 +28,14 @@ Conteúdo aberto e gratuito — ARCKHÉ AI.
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-motion-rise/cursos/287-motion-rise-v6-animacoes-que-saem-de-um-pedido/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-motion-rise/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-motion-rise/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-motion-rise/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-motion-rise/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-motion-rise/)
 
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-motion-rise/cursos/287-motion-rise-v6-animacoes-que-saem-de-um-pedido/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-motion-rise/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-motion-rise/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-motion-rise/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-motion-rise/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-motion-rise/)
 <!-- /arckhe-backlink:v1 -->

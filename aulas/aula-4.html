@@ -1,154 +1,39 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-<section class="view" id="v-aula-4" data-aula="4" data-tempo="15min">
-<div class="aula">
-<header class="a-hero">
-  <p class="kicker">Aula 4 de 10</p>
-  <h1>O slide e a página que <em>ganham vida</em></h1>
-  <figure class="cena"><img src="assets/img/aula-4.webp" width="1280" height="720" alt="Um corretor de imóveis apresenta a um casal de clientes; na tela da parede, um slide com uma linha de luz atravessando o quadro."></figure>
-  <p class="promise">Você consegue transformar um slide que já tem num loop de 10 segundos com as cores exatas da sua marca.</p>
-  <p class="why">Você já tem slides e uma página de apresentaçêo. Refazer tudo como animaçêo parece trabalho de semanas. Nêo é: o slide que existe vira a referência do pedido.</p>
-  <div class="em1min">
-    <p class="k">Em 1 minuto</p>
-    <ol>
-      <li>Tire um print do slide e anexe no pedido: ele é o R.</li>
-      <li>Para as cores exatas, peça à IA que leia a sua página e liste os códigos.</li>
-      <li>Na página, o texto continua texto; só o enfeite vira animaçêo.</li>
-    </ol>
-  </div>
-</header>
-
-<section class="step" data-kind="pratica">
-  <h2><span class="n">1</span>O slide que você já tem é a referência</h2>
-  <p>Abra o slide e tire um print. No Windows, aperte Windows + Shift + S e selecione. No Mac, Command + Shift + 4. Depois arraste a imagem para a caixa de mensagem.</p>
-  <p data-ex="corretor">Um corretor tinha um slide com as três etapas da compra: visita, proposta e escritura. Anexou o print e pediu que um feixe percorresse as etapas.</p>
-  <figure class="largo">
-    <div class="tela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Chat de IA · Opus 5.5</span></div>
-      <div class="tela-body">
-        <p class="msg eu"><span class="quem">Você</span>[print do slide anexado]
-R: Aqui está o meu slide (print anexado). Mantenha a mesma composiçêo e os mesmos textos.
-I: Um loop de 10 segundos: um feixe de luz percorre a linha do tempo e acende as três etapas.
-S: As cores do próprio slide, um único destaque. Movimento lento e suave.
-E: (a linha de sempre)</p>
-        <p class="msg ia ok"><span class="quem">IA</span>Mantive os títulos Visita, Proposta e Escritura do seu slide, na mesma posiçêo. O feixe acende uma etapa a cada três segundos e volta ao início.</p>
-      </div>
-      <p class="tela-nota bom">A IA nêo inventou etapa: usou os textos que estavam no print.</p>
-    </div>
-  </figure>
-  <figure class="largo">
-    <div class="lado">
-      <div class="neutro"><span class="rot">Slide parado</span><img src="assets/img/slide-parado.webp" width="640" height="360" loading="lazy" style="width:100%;height:auto;border-radius:8px" alt="Slide com o título Do pedido à entrega e uma linha com três etapas apagadas."></div>
-      <div class="bom"><span class="rot">Quadro da animaçêo</span><img src="assets/img/slide-animado.webp" width="640" height="360" loading="lazy" style="width:100%;height:auto;border-radius:8px" alt="O mesmo slide no meio da animaçêo: um feixe laranja percorreu a linha e as três etapas estêo acesas."></div>
-    </div>
-    <figcaption>O mesmo slide: mesmos textos e mesma composiçêo, agora com o feixe acendendo as etapas.</figcaption>
-  </figure>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">2</span>As cores exatas vêm da sua página</h2>
-  <p>Toda página de internet guarda as cores num <span class="gterm" data-def="um código de seis letras e números, como #1f5c4a, que identifica uma cor exata. Com ele, a cor sai idêntica em qualquer lugar.">código de cor</span>. Com ele, o verde da animaçêo sai igual ao verde do site.</p>
-  <p>Você nêo precisa procurar. Peça à IA que abra a página e liste o que encontrar.</p>
-  <p data-ex="confeiteira">Uma confeiteira pediu isso para a página de encomendas dela. Recebeu a lista e colou no R dos pedidos seguintes.</p>
-  <figure class="largo">
-    <div class="tela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Chat de IA · Opus 5.5</span></div>
-      <div class="tela-body">
-        <p class="msg eu"><span class="quem">Você</span>Abra &lt;minhapagina.com.br&gt;, leia o código da página e me devolva em lista: nome da marca, endereço do logotipo, de 2 a 4 cores principais com o código, e as letras dos títulos e do texto. Nêo invente nada: só o que estiver na página.</p>
-        <p class="msg ia ok"><span class="quem">IA</span>Nome: [nome da marca]
-Logotipo: [endereço da imagem]
-Cores: [código 1] fundo, [código 2] títulos, [código 3] botões
-Letras: [letra dos títulos], [letra do texto]</p>
-      </div>
-      <p class="tela-nota bom">Uma lista curta que você guarda e cola no R de todo pedido.</p>
-    </div>
-  </figure>
-  <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Nêo tem página própria, ou a IA nêo consegue abrir? Tire um print do seu perfil na rede social ou de um material seu e escreva "leia as cores deste print". O código pode vir aproximado; confira comparando com o site.</p></div>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">3</span>Se você tem página, o texto continua texto</h2>
-  <p>A animaçêo também pode morar no topo da sua página. Uma regra evita dor de cabeça: título, frase e botêo continuam texto de verdade. Só o enfeite vira animaçêo.</p>
-  <figure class="largo">
-    <div class="lado">
-      <div class="antes"><span class="rot">Título desenhado</span><p>O título faz parte da animaçêo.</p><p>Nêo dá para copiar, fica borrado em algumas telas e quem procura na internet nêo encontra essa frase.</p></div>
-      <div class="depois"><span class="rot">Título como texto</span><p>O título é texto por cima; a animaçêo fica atrás.</p><p>Nítido em qualquer tela, lido pela busca, fácil de trocar.</p></div>
-    </div>
-  </figure>
-  <p data-ex="confeiteira">No topo da página de encomendas, a confeiteira pediu confeitos que caem devagar atrás do título "Encomendas abertas". O título ficou como texto, e ela troca a frase quando quiser.</p>
-</section>
-
-<section class="practice" data-mode="prompt">
-  <p class="pk">Pratique agora <span class="pcount">0/3</span></p>
-  <h3 class="ph">Dê movimento a um slide seu</h3>
-  <p class="pgoal">Pronto quando o seu slide estiver rodando em loop, com os seus textos e as suas cores. No computador, cerca de 10 minutos.</p>
-  <p class="psafe">O slide original nêo muda: você só manda uma cópia em imagem. Nêo tem slide pronto? Use a foto de um cartaz ou de uma página impressa sua.</p>
-  <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">R: Aqui está o meu slide (print anexado). Mantenha a mesma composiçêo e os mesmos textos. Cores: &lt;cole a lista de cores, se tiver&gt;.
+<style>@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <section class="view" id="v-aula-4" data-aula="4" data-tempo="15min"> <div class="aula"> <header class="a-hero"> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <p class="kicker">Aula 4 de 10</p> <h1>O slide e a página que <em>ganham vida</em></h1> <figure class="cena"><img src="https://linnoff88-dev.github.io/arckhe-motion-rise/aulas/" width="1280" height="720" alt="Um corretor de imóveis apresenta a um casal de clientes; na tela da parede, um slide com uma linha de luz atravessando o quadro."></figure> <p class="promise">Você consegue transformar um slide que já tem num loop de 10 segundos com as cores exatas da sua marca.</p> <p class="why">Você já tem slides e uma página de apresentação. Refazer tudo como animação parece trabalho de semanas. Não é: o slide que existe vira a referência do pedido.</p> <div class="em1min"> <p class="k">Em 1 minuto</p> <ol> <li>Tire um print do slide e anexe no pedido: ele é o R.</li> <li>Para as cores exatas, peça à IA que leia a sua página e liste os códigos.</li> <li>Na página, o texto continua texto; só o enfeite vira animação.</li> </ol> </div> </header> <section class="step" data-kind="pratica"> <h2><span class="n">1</span>O slide que você já tem é a referência</h2> <p>Abra o slide e tire um print. No Windows, aperte Windows + Shift + S e selecione. No Mac, Command + Shift + 4. Depois arraste a imagem para a caixa de mensagem.</p> <p data-ex="corretor">Um corretor tinha um slide com as três etapas da compra: visita, proposta e escritura. Anexou o print e pediu que um feixe percorresse as etapas.</p> <figure class="largo"> <div class="tela"> <div class="tela-top"><i></i><i></i><i></i><span>Chat de IA · Opus 5.5</span></div> <div class="tela-body"> <p class="msg eu"><span class="quem">Você</span>[print do slide anexado] R: Aqui está o meu slide (print anexado). Mantenha a mesma composição e os mesmos textos. I: Um loop de 10 segundos: um feixe de luz percorre a linha do tempo e acende as três etapas. S: As cores do próprio slide, um único destaque. Movimento lento e suave. E: (a linha de sempre)</p> <p class="msg ia ok"><span class="quem">IA</span>Mantive os títulos Visita, Proposta e Escritura do seu slide, na mesma posição. O feixe acende uma etapa a cada três segundos e volta ao início.</p> </div> <p class="tela-nota bom">A IA não inventou etapa: usou os textos que estavam no print.</p> </div> </figure> <figure class="largo"> <div class="lado"> <div class="neutro"><span class="rot">Slide parado</span><img src="https://linnoff88-dev.github.io/arckhe-motion-rise/aulas/" width="640" height="360" loading="lazy" style="width:100%;height:auto;border-radius:8px" alt="Slide com o título Do pedido à entrega e uma linha com três etapas apagadas."></div> <div class="bom"><span class="rot">Quadro da animação</span><img src="https://linnoff88-dev.github.io/arckhe-motion-rise/aulas/" width="640" height="360" loading="lazy" style="width:100%;height:auto;border-radius:8px" alt="O mesmo slide no meio da animação: um feixe laranja percorreu a linha e as três etapas estão acesas."></div> </div> <figcaption>O mesmo slide: mesmos textos e mesma composição, agora com o feixe acendendo as etapas.</figcaption> </figure> </section> <section class="step" data-kind="fundamento"> <h2><span class="n">2</span>As cores exatas vêm da sua página</h2> <p>Toda página de internet guarda as cores num <span class="gterm" data-def="um código de seis letras e números, como #1f5c4a, que identifica uma cor exata. Com ele, a cor sai idêntica em qualquer lugar.">código de cor</span>. Com ele, o verde da animação sai igual ao verde do site.</p> <p>Você não precisa procurar. Peça à IA que abra a página e liste o que encontrar.</p> <p data-ex="confeiteira">Uma confeiteira pediu isso para a página de encomendas dela. Recebeu a lista e colou no R dos pedidos seguintes.</p> <figure class="largo"> <div class="tela"> <div class="tela-top"><i></i><i></i><i></i><span>Chat de IA · Opus 5.5</span></div> <div class="tela-body"> <p class="msg eu"><span class="quem">Você</span>Abra &lt;minhapagina.com.br&gt;, leia o código da página e me devolva em lista: nome da marca, endereço do logotipo, de 2 a 4 cores principais com o código, e as letras dos títulos e do texto. Não invente nada: só o que estiver na página.</p> <p class="msg ia ok"><span class="quem">IA</span>Nome: [nome da marca] Logotipo: [endereço da imagem] Cores: [código 1] fundo, [código 2] títulos, [código 3] botões Letras: [letra dos títulos], [letra do texto]</p> </div> <p class="tela-nota bom">Uma lista curta que você guarda e cola no R de todo pedido.</p> </div> </figure> <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Não tem página própria, ou a IA não consegue abrir? Tire um print do seu perfil na rede social ou de um material seu e escreva "leia as cores deste print". O código pode vir aproximado; confira comparando com o site.</p></div> </section> <section class="step" data-kind="fundamento"> <h2><span class="n">3</span>Se você tem página, o texto continua texto</h2> <p>A animação também pode morar no topo da sua página. Uma regra evita dor de cabeça: título, frase e botão continuam texto de verdade. Só o enfeite vira animação.</p> <figure class="largo"> <div class="lado"> <div class="antes"><span class="rot">Título desenhado</span><p>O título faz parte da animação.</p><p>Não dá para copiar, fica borrado em algumas telas e quem procura na internet não encontra essa frase.</p></div> <div class="depois"><span class="rot">Título como texto</span><p>O título é texto por cima; a animação fica atrás.</p><p>Nítido em qualquer tela, lido pela busca, fácil de trocar.</p></div> </div> </figure> <p data-ex="confeiteira">No topo da página de encomendas, a confeiteira pediu confeitos que caem devagar atrás do título "Encomendas abertas". O título ficou como texto, e ela troca a frase quando quiser.</p> </section> <section class="practice" data-mode="prompt"> <p class="pk">Pratique agora <span class="pcount">0/3</span></p> <h3 class="ph">Dê movimento a um slide seu</h3> <p class="pgoal">Pronto quando o seu slide estiver rodando em loop, com os seus textos e as suas cores. No computador, cerca de 10 minutos.</p> <p class="psafe">O slide original não muda: você só manda uma cópia em imagem. Não tem slide pronto? Use a foto de um cartaz ou de uma página impressa sua.</p> <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">R: Aqui está o meu slide (print anexado). Mantenha a mesma composição e os mesmos textos. Cores: &lt;cole a lista de cores, se tiver&gt;.
 I: Um loop de 10 segundos que explica a ideia do slide: &lt;o que acontece — ex.: um feixe de luz percorre a linha e acende as três etapas&gt;.
 S: As cores do próprio slide, um único destaque. Movimento lento e suave; o último quadro é igual ao primeiro. 1920x1080.
-E: Desenhe todos os quadros em código a partir de uma única funçêo render(t). Adicione textura real para parecer feito à mêo. Antes de terminar, confira os quadros em 0%, 25%, 50%, 75% e 100% e corrija o que estiver errado.</pre></div>
-  <details class="mais"><summary>Veja a linha I escrita por uma confeiteira</summary>
-    <p>"I: Um loop de 10 segundos: os quatro sabores do slide aparecem um por vez, como se fossem servidos, e depois saem juntos."</p>
-  </details>
-  <ol class="psteps">
-    <li><label><input type="checkbox" data-ptask="1"> <span>Tire o print do slide e arraste para a caixa de mensagem do Claude (Opus 5.5).</span></label></li>
-    <li><label><input type="checkbox" data-ptask="2"> <span>Cole o molde, escreva a linha I e envie.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="3"> <span>Peça a faixa dos cinco quadros (aula 3) e confira se os textos sêo exatamente os do slide.</span></label></li>
-  </ol>
-  <p class="pdone">Você transformou material que já tinha em animaçêo, sem começar do zero.</p>
-</section>
-
-<div class="fecho">
-  <div class="cola">
-    <p class="k">Cola da aula</p>
-    <h3>Dar vida ao que já existe</h3>
-    <ol>
-      <li><span><b>Print é referência</b>o slide anexado vira o R do pedido.</span></li>
-      <li><span><b>Código de cor</b>peça a lista lida da sua página e reaproveite.</span></li>
-      <li><span><b>Texto é texto</b>na página, só o enfeite vira animaçêo.</span></li>
-    </ol>
-  </div>
-  <div class="next-action">
-    <p class="nak">Seu próximo passo</p>
-    <p class="na-win">Você já sabe animar um slide seu com as cores certas.</p>
-    <p class="na-action">Peça hoje a lista de cores da sua página e guarde junto do seu molde RISE.</p>
-    <p class="na-hook">Na próxima aula: o formato que mais aparece no celular. Um vídeo seu falando, com animaçêo em cima e legenda que acende palavra por palavra.</p>
-  </div>
-</div>
-<nav class="lnav"><a href="#aula-3">← aula anterior</a><a class="next" href="#aula-5">próxima aula →</a></nav>
-<p class="aula-pe">Aula 4 · Motion RISE v6 · ARCKHÉ AI</p>
-</div>
-<script type="application/json" id="cards-4">
-[
-  {"front":"Você quer animar a apresentaçêo de vendas que já tem. Qual o primeiro gesto?","back":"Tirar um print do slide e anexar no pedido. Ele vira a referência: composiçêo, textos e cores."},
-  {"front":"O verde da animaçêo saiu diferente do verde do seu site. O que faltou no pedido?","back":"O código exato da cor. Peça à IA a lista de cores lida da sua página e cole no R."},
-  {"front":"Na animaçêo do topo da página, o título deve ser desenhado junto ou ficar como texto?","back":"Como texto, por cima da animaçêo. Fica nítido, a busca lê e você troca a frase sem refazer a animaçêo."}
-]
-</script>
-</section>
+E: Desenhe todos os quadros em código a partir de uma única função render(t). Adicione textura real para parecer feito à mão. Antes de terminar, confira os quadros em 0%, 25%, 50%, 75% e 100% e corrija o que estiver errado.</pre></div> <details class="mais"><summary>Veja a linha I escrita por uma confeiteira</summary> <p>"I: Um loop de 10 segundos: os quatro sabores do slide aparecem um por vez, como se fossem servidos, e depois saem juntos."</p> </details> <ol class="psteps"> <li><label><input type="checkbox" data-ptask="1"> <span>Tire o print do slide e arraste para a caixa de mensagem do Claude (Opus 5.5).</span></label></li> <li><label><input type="checkbox" data-ptask="2"> <span>Cole o molde, escreva a linha I e envie.</span></label></li> <li><label><input type="checkbox" data-ptask="3"> <span>Peça a faixa dos cinco quadros (aula 3) e confira se os textos são exatamente os do slide.</span></label></li> </ol> <p class="pdone">Você transformou material que já tinha em animação, sem começar do zero.</p> </section> <div class="fecho"> <div class="cola"> <p class="k">Cola da aula</p> <h3>Dar vida ao que já existe</h3> <ol> <li><span><b>Print é referência</b>o slide anexado vira o R do pedido.</span></li> <li><span><b>Código de cor</b>peça a lista lida da sua página e reaproveite.</span></li> <li><span><b>Texto é texto</b>na página, só o enfeite vira animação.</span></li> </ol> </div> <div class="next-action"> <p class="nak">Seu próximo passo</p> <p class="na-win">Você já sabe animar um slide seu com as cores certas.</p> <p class="na-action">Peça hoje a lista de cores da sua página e guarde junto do seu molde RISE.</p> <p class="na-hook">Na próxima aula: o formato que mais aparece no celular. Um vídeo seu falando, com animação em cima e legenda que acende palavra por palavra.</p> </div> </div> <nav class="lnav"><a href="#aula-3">← aula anterior</a><a class="next" href="#aula-5">próxima aula →</a></nav> <p class="aula-pe">Aula 4 · Motion RISE v6 · ARCKHÉ AI</p> </div> <script type="application/json" id="cards-4"> [
+  {"front":"Você quer animar a apresentação de vendas que já tem. Qual o primeiro gesto?","back":"Tirar um print do slide e anexar no pedido. Ele vira a referência: composição, textos e cores."},
+  {"front":"O verde da animação saiu diferente do verde do seu site. O que faltou no pedido?","back":"O código exato da cor. Peça à IA a lista de cores lida da sua página e cole no R."},
+  {"front":"Na animação do topo da página, o título deve ser desenhado junto ou ficar como texto?","back":"Como texto, por cima da animação. Fica nítido, a busca lê e você troca a frase sem refazer a animação."}
+] </script> </section> 

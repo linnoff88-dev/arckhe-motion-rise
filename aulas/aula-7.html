@@ -1,141 +1,39 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-<section class="view" id="v-aula-7" data-aula="7" data-tempo="14min">
-<div class="aula">
-<header class="a-hero">
-  <p class="kicker">Aula 7 de 10</p>
-  <h1>O logotipo que se mexe, <em>com som</em></h1>
-  <figure class="cena"><img src="assets/img/aula-7.webp" width="1280" height="720" alt="Uma confeiteira de fones de ouvido, no sofá, sorri para um tablet que mostra um logotipo animado, com um caderno de formas desenhadas no colo."></figure>
-  <p class="promise">Você consegue fazer uma vinheta de 5 segundos com um logotipo real se mexendo do jeito da marca, com um som curto sincronizado.</p>
-  <p class="why">Nada chama mais a atençêo de uma marca do que o próprio logotipo. Abrir uma apresentaçêo com o logotipo do cliente animado mostra cuidado. Antes, isso exigia um animador; agora cabe num pedido.</p>
-  <div class="em1min">
-    <p class="k">Em 1 minuto</p>
-    <ol>
-      <li>Use sempre o arquivo real do logotipo. Desenhado de memória, sai errado.</li>
-      <li>Pergunte qual movimento combina com a marca, e nêo qual animaçêo serve para todas.</li>
-      <li>O som também sai do pedido, sincronizado com o movimento, começando mudo.</li>
-    </ol>
-  </div>
-</header>
-
-<section class="step" data-kind="pratica">
-  <h2><span class="n">1</span>O arquivo real, nunca de memória</h2>
-  <p>Se você pedir "o logotipo da imobiliária tal", a IA desenha de memória. Sai parecido e errado. Anexe o arquivo. Serve PNG; o melhor formato é o <span class="gterm" data-def="um tipo de imagem feito de linhas e formas, e nêo de pontinhos. Aumenta sem borrar, e a IA consegue mexer em cada parte do desenho.">SVG</span>.</p>
-  <p data-ex="corretor">Um corretor ia apresentar imóveis a uma construtora parceira. No site dela, clicou com o botêo direito no logotipo › Salvar imagem como. No celular, é tocar e segurar no logotipo › Salvar imagem. Anexou o arquivo no pedido.</p>
-  <figure class="largo">
-    <div class="lado">
-      <div class="antes"><span class="rot">De memória</span><p><b>Pedido:</b> "anime o logotipo da construtora X".</p><p><b>Resultado:</b> letra diferente, cor parecida, símbolo inventado.</p></div>
-      <div class="depois"><span class="rot">Arquivo real</span><p><b>Pedido:</b> "anime o logotipo anexado; use as formas e cores exatas".</p><p><b>Resultado:</b> o logotipo idêntico, agora em movimento.</p></div>
-    </div>
-  </figure>
-  <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Se o site nêo deixar salvar o logotipo, peça o arquivo ao cliente: "pode me mandar o logotipo em SVG ou em PNG com fundo transparente?". Toda empresa tem.</p></div>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">2</span>Qual movimento é a cara da marca?</h2>
-  <p>Aplicar a mesma animaçêo em todo logotipo deixa tudo igual. A pergunta certa é: como essa marca se move? Uma marca de blocos se monta. Uma marca de música pulsa. Uma marca de esporte risca a tela.</p>
-  <p data-ex="confeiteira">O logotipo de uma confeiteira tem um bolinho com cobertura. Ela pediu que a cobertura escorresse até formar o nome do ateliê.</p>
-  <figure class="largo">
-    <div class="tela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Chat de IA · Opus 5.5</span></div>
-      <div class="tela-body">
-        <p class="msg eu"><span class="quem">Você</span>R: Logotipo anexado (arquivo SVG). Use formas e cores exatas.
-I: Uma revelaçêo de 5 segundos: a cobertura do bolinho escorre devagar e forma o nome do ateliê embaixo dele.
-S: Movimento com a energia da marca: doce e calmo. Escreva um som de 3 segundos em código, sincronizado com o movimento. Começa mudo.</p>
-        <p class="msg ia ok"><span class="quem">IA</span>Pronto. A cobertura escorre em 2 segundos e o nome aparece letra a letra. O som é um sino suave que toca quando o nome completa. Há um botêo para ligar o som.</p>
-      </div>
-      <p class="tela-nota bom">O movimento conta algo sobre a marca, e o som marca o momento certo.</p>
-    </div>
-  </figure>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">3</span>O som também sai do pedido</h2>
-  <p>A IA escreve uma pequena <span class="gterm" data-def="uma música curtinha, de poucos segundos, que identifica a marca, como a de abertura de um programa.">vinheta sonora</span> no próprio código, sem baixar música de lugar nenhum. O som fica preso ao movimento: toca quando a animaçêo chega no ponto combinado.</p>
-  <p>Peça sempre para começar mudo, com um botêo para ligar. Som que dispara sozinho incomoda quem está em lugar silencioso. Veja uma vinheta assim rodando e toque em <b>ligar som</b>.</p>
-  <figure class="largo">
-    <iframe src="exemplos/logo-cobertura.html" title="Vinheta de logotipo: a cobertura de um bolinho escorre e o nome Ateliê Doce aparece letra a letra; um botêo liga o som de sino." loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;border-radius:12px;display:block"></iframe>
-    <figcaption><b>Vinheta de verdade</b>, com um logotipo inventado para o exemplo. O sino toca quando o nome completa.</figcaption>
-  </figure>
-  <figure class="largo">
-    <div class="lado">
-      <div class="bom"><span class="rot">O que a IA faz</span><p>Desenha o movimento, compõe o som de 3 segundos e sincroniza os dois.</p></div>
-      <div class="neutro"><span class="rot">O que é seu</span><p>Usar o logotipo de outra empresa só com autorizaçêo dela, ou numa apresentaçêo feita para ela.</p></div>
-    </div>
-  </figure>
-</section>
-
-<section class="practice" data-mode="prompt">
-  <p class="pk">Pratique agora <span class="pcount">0/3</span></p>
-  <h3 class="ph">Anime o seu logotipo</h3>
-  <p class="pgoal">Pronto quando a vinheta de 5 segundos rodar com o seu logotipo idêntico e o som tocar no momento certo. No computador, cerca de 8 minutos.</p>
-  <p class="psafe">Use o seu próprio logotipo nesta prática. Sem logotipo? Use a primeira letra do seu nome, na sua cor preferida.</p>
-  <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">R: O meu logotipo está anexado (SVG ou PNG). Use formas e cores exatas; nêo redesenhe.
-I: Uma revelaçêo de 5 segundos: &lt;o movimento que é a cara da marca — ex.: a cobertura escorre e forma o nome&gt;.
-S: Movimento com a energia da marca: &lt;calma, alegre, firme, rápida&gt;. Escreva um som de 3 segundos em código, sincronizado com o movimento. Começa mudo, com um botêo para ligar o som.
-E: Desenhe todos os quadros em código a partir de uma única funçêo render(t). Adicione textura real para parecer feito à mêo. Antes de terminar, confira os quadros em 0%, 25%, 50%, 75% e 100% e corrija o que estiver errado.</pre></div>
-  <details class="mais"><summary>Veja a linha I escrita por um corretor</summary>
-    <p>"I: Uma revelaçêo de 5 segundos: a porta do símbolo da imobiliária se abre, a luz entra e o nome aparece na soleira."</p>
-  </details>
-  <ol class="psteps">
-    <li><label><input type="checkbox" data-ptask="1"> <span>Anexe o arquivo do logotipo no chat do Claude (Opus 5.5).</span></label></li>
-    <li><label><input type="checkbox" data-ptask="2"> <span>Escreva o movimento que é a cara da sua marca e envie.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="3"> <span>Compare o logotipo parado no último quadro com o original: estêo idênticos?</span></label></li>
-  </ol>
-  <p class="pdone">Você fez uma vinheta de marca com movimento e som, pronta para abrir uma apresentaçêo.</p>
-</section>
-
-<div class="fecho">
-  <div class="cola">
-    <p class="k">Cola da aula</p>
-    <h3>Logotipo em movimento</h3>
-    <ol>
-      <li><span><b>Arquivo real</b>anexe o SVG ou o PNG; nunca peça de memória.</span></li>
-      <li><span><b>Movimento da marca</b>blocos montam, música pulsa, esporte risca.</span></li>
-      <li><span><b>Som sincronizado</b>3 segundos em código, começa mudo.</span></li>
-    </ol>
-  </div>
-  <div class="next-action">
-    <p class="nak">Seu próximo passo</p>
-    <p class="na-win">Você já sabe transformar um logotipo parado numa vinheta com som.</p>
-    <p class="na-action">Na próxima apresentaçêo para um cliente, abra com o logotipo dele animado, com o arquivo que ele mandar.</p>
-    <p class="na-hook">Na próxima aula: você viu uma imagem linda e quer aquele estilo. Vai aprender a pegar o estilo sem copiar a imagem.</p>
-  </div>
-</div>
-<nav class="lnav"><a href="#aula-6">← aula anterior</a><a class="next" href="#aula-8">próxima aula →</a></nav>
-<p class="aula-pe">Aula 7 · Motion RISE v6 · ARCKHÉ AI</p>
-</div>
-<script type="application/json" id="cards-7">
-[
-  {"front":"Você pediu \"anime o logotipo da construtora\" e o símbolo veio diferente. O que corrige?","back":"Anexar o arquivo real do logotipo e escrever \"use formas e cores exatas; nêo redesenhe\"."},
-  {"front":"Uma marca de academia e uma de chá pedem vinheta. O movimento deve ser o mesmo?","back":"Nêo. A academia pede algo firme e rápido; o chá, algo lento e suave. O movimento conta quem a marca é."},
-  {"front":"Por que pedir que a vinheta comece muda?","back":"Porque som que dispara sozinho incomoda quem está em lugar silencioso. Com um botêo, a pessoa escolhe ouvir."}
-]
-</script>
-</section>
+<style>@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <section class="view" id="v-aula-7" data-aula="7" data-tempo="14min"> <div class="aula"> <header class="a-hero"> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <p class="kicker">Aula 7 de 10</p> <h1>O logotipo que se mexe, <em>com som</em></h1> <figure class="cena"><img src="https://linnoff88-dev.github.io/arckhe-motion-rise/aulas/" width="1280" height="720" alt="Uma confeiteira de fones de ouvido, no sofá, sorri para um tablet que mostra um logotipo animado, com um caderno de formas desenhadas no colo."></figure> <p class="promise">Você consegue fazer uma vinheta de 5 segundos com um logotipo real se mexendo do jeito da marca, com um som curto sincronizado.</p> <p class="why">Nada chama mais a atenção de uma marca do que o próprio logotipo. Abrir uma apresentação com o logotipo do cliente animado mostra cuidado. Antes, isso exigia um animador; agora cabe num pedido.</p> <div class="em1min"> <p class="k">Em 1 minuto</p> <ol> <li>Use sempre o arquivo real do logotipo. Desenhado de memória, sai errado.</li> <li>Pergunte qual movimento combina com a marca, e não qual animação serve para todas.</li> <li>O som também sai do pedido, sincronizado com o movimento, começando mudo.</li> </ol> </div> </header> <section class="step" data-kind="pratica"> <h2><span class="n">1</span>O arquivo real, nunca de memória</h2> <p>Se você pedir "o logotipo da imobiliária tal", a IA desenha de memória. Sai parecido e errado. Anexe o arquivo. Serve PNG; o melhor formato é o <span class="gterm" data-def="um tipo de imagem feito de linhas e formas, e não de pontinhos. Aumenta sem borrar, e a IA consegue mexer em cada parte do desenho.">SVG</span>.</p> <p data-ex="corretor">Um corretor ia apresentar imóveis a uma construtora parceira. No site dela, clicou com o botão direito no logotipo › Salvar imagem como. No celular, é tocar e segurar no logotipo › Salvar imagem. Anexou o arquivo no pedido.</p> <figure class="largo"> <div class="lado"> <div class="antes"><span class="rot">De memória</span><p><b>Pedido:</b> "anime o logotipo da construtora X".</p><p><b>Resultado:</b> letra diferente, cor parecida, símbolo inventado.</p></div> <div class="depois"><span class="rot">Arquivo real</span><p><b>Pedido:</b> "anime o logotipo anexado; use as formas e cores exatas".</p><p><b>Resultado:</b> o logotipo idêntico, agora em movimento.</p></div> </div> </figure> <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Se o site não deixar salvar o logotipo, peça o arquivo ao cliente: "pode me mandar o logotipo em SVG ou em PNG com fundo transparente?". Toda empresa tem.</p></div> </section> <section class="step" data-kind="fundamento"> <h2><span class="n">2</span>Qual movimento é a cara da marca?</h2> <p>Aplicar a mesma animação em todo logotipo deixa tudo igual. A pergunta certa é: como essa marca se move? Uma marca de blocos se monta. Uma marca de música pulsa. Uma marca de esporte risca a tela.</p> <p data-ex="confeiteira">O logotipo de uma confeiteira tem um bolinho com cobertura. Ela pediu que a cobertura escorresse até formar o nome do ateliê.</p> <figure class="largo"> <div class="tela"> <div class="tela-top"><i></i><i></i><i></i><span>Chat de IA · Opus 5.5</span></div> <div class="tela-body"> <p class="msg eu"><span class="quem">Você</span>R: Logotipo anexado (arquivo SVG). Use formas e cores exatas. I: Uma revelação de 5 segundos: a cobertura do bolinho escorre devagar e forma o nome do ateliê embaixo dele. S: Movimento com a energia da marca: doce e calmo. Escreva um som de 3 segundos em código, sincronizado com o movimento. Começa mudo.</p> <p class="msg ia ok"><span class="quem">IA</span>Pronto. A cobertura escorre em 2 segundos e o nome aparece letra a letra. O som é um sino suave que toca quando o nome completa. Há um botão para ligar o som.</p> </div> <p class="tela-nota bom">O movimento conta algo sobre a marca, e o som marca o momento certo.</p> </div> </figure> </section> <section class="step" data-kind="fundamento"> <h2><span class="n">3</span>O som também sai do pedido</h2> <p>A IA escreve uma pequena <span class="gterm" data-def="uma música curtinha, de poucos segundos, que identifica a marca, como a de abertura de um programa.">vinheta sonora</span> no próprio código, sem baixar música de lugar nenhum. O som fica preso ao movimento: toca quando a animação chega no ponto combinado.</p> <p>Peça sempre para começar mudo, com um botão para ligar. Som que dispara sozinho incomoda quem está em lugar silencioso. Veja uma vinheta assim rodando e toque em <b>ligar som</b>.</p> <figure class="largo"> <iframe src="https://linnoff88-dev.github.io/arckhe-motion-rise/aulas/" title="Vinheta de logotipo: a cobertura de um bolinho escorre e o nome Ateliê Doce aparece letra a letra; um botão liga o som de sino." loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;border-radius:12px;display:block"></iframe> <figcaption><b>Vinheta de verdade</b>, com um logotipo inventado para o exemplo. O sino toca quando o nome completa.</figcaption> </figure> <figure class="largo"> <div class="lado"> <div class="bom"><span class="rot">O que a IA faz</span><p>Desenha o movimento, compõe o som de 3 segundos e sincroniza os dois.</p></div> <div class="neutro"><span class="rot">O que é seu</span><p>Usar o logotipo de outra empresa só com autorização dela, ou numa apresentação feita para ela.</p></div> </div> </figure> </section> <section class="practice" data-mode="prompt"> <p class="pk">Pratique agora <span class="pcount">0/3</span></p> <h3 class="ph">Anime o seu logotipo</h3> <p class="pgoal">Pronto quando a vinheta de 5 segundos rodar com o seu logotipo idêntico e o som tocar no momento certo. No computador, cerca de 8 minutos.</p> <p class="psafe">Use o seu próprio logotipo nesta prática. Sem logotipo? Use a primeira letra do seu nome, na sua cor preferida.</p> <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">R: O meu logotipo está anexado (SVG ou PNG). Use formas e cores exatas; não redesenhe.
+I: Uma revelação de 5 segundos: &lt;o movimento que é a cara da marca — ex.: a cobertura escorre e forma o nome&gt;.
+S: Movimento com a energia da marca: &lt;calma, alegre, firme, rápida&gt;. Escreva um som de 3 segundos em código, sincronizado com o movimento. Começa mudo, com um botão para ligar o som.
+E: Desenhe todos os quadros em código a partir de uma única função render(t). Adicione textura real para parecer feito à mão. Antes de terminar, confira os quadros em 0%, 25%, 50%, 75% e 100% e corrija o que estiver errado.</pre></div> <details class="mais"><summary>Veja a linha I escrita por um corretor</summary> <p>"I: Uma revelação de 5 segundos: a porta do símbolo da imobiliária se abre, a luz entra e o nome aparece na soleira."</p> </details> <ol class="psteps"> <li><label><input type="checkbox" data-ptask="1"> <span>Anexe o arquivo do logotipo no chat do Claude (Opus 5.5).</span></label></li> <li><label><input type="checkbox" data-ptask="2"> <span>Escreva o movimento que é a cara da sua marca e envie.</span></label></li> <li><label><input type="checkbox" data-ptask="3"> <span>Compare o logotipo parado no último quadro com o original: estão idênticos?</span></label></li> </ol> <p class="pdone">Você fez uma vinheta de marca com movimento e som, pronta para abrir uma apresentação.</p> </section> <div class="fecho"> <div class="cola"> <p class="k">Cola da aula</p> <h3>Logotipo em movimento</h3> <ol> <li><span><b>Arquivo real</b>anexe o SVG ou o PNG; nunca peça de memória.</span></li> <li><span><b>Movimento da marca</b>blocos montam, música pulsa, esporte risca.</span></li> <li><span><b>Som sincronizado</b>3 segundos em código, começa mudo.</span></li> </ol> </div> <div class="next-action"> <p class="nak">Seu próximo passo</p> <p class="na-win">Você já sabe transformar um logotipo parado numa vinheta com som.</p> <p class="na-action">Na próxima apresentação para um cliente, abra com o logotipo dele animado, com o arquivo que ele mandar.</p> <p class="na-hook">Na próxima aula: você viu uma imagem linda e quer aquele estilo. Vai aprender a pegar o estilo sem copiar a imagem.</p> </div> </div> <nav class="lnav"><a href="#aula-6">← aula anterior</a><a class="next" href="#aula-8">próxima aula →</a></nav> <p class="aula-pe">Aula 7 · Motion RISE v6 · ARCKHÉ AI</p> </div> <script type="application/json" id="cards-7"> [
+  {"front":"Você pediu \"anime o logotipo da construtora\" e o símbolo veio diferente. O que corrige?","back":"Anexar o arquivo real do logotipo e escrever \"use formas e cores exatas; não redesenhe\"."},
+  {"front":"Uma marca de academia e uma de chá pedem vinheta. O movimento deve ser o mesmo?","back":"Não. A academia pede algo firme e rápido; o chá, algo lento e suave. O movimento conta quem a marca é."},
+  {"front":"Por que pedir que a vinheta comece muda?","back":"Porque som que dispara sozinho incomoda quem está em lugar silencioso. Com um botão, a pessoa escolhe ouvir."}
+] </script> </section> 
